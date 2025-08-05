@@ -11,7 +11,7 @@ const fs = require("fs");
 
 // Inisialisasi aplikasi Express
 const app = express();
-const PORT = process.env.PORT || 5000;
+// const PORT = process.env.PORT || 5000;
 
 // --- Middleware ---
 app.use(
@@ -48,6 +48,7 @@ const db = mysql.createPool({
   user: process.env.DB_USER || "root",
   password: process.env.DB_PASSWORD || "",
   database: process.env.DB_NAME || "portofolio",
+  port: process.env.DB_PORT,
   multipleStatements: true,
 });
 
